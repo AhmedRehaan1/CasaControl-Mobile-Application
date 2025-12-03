@@ -73,4 +73,3 @@ The project follows the recommended app architecture:
 
 ## License
 [Add License Here, e.g., MIT License]
->>>>>>> 5a19ab3 (Masmas1)
