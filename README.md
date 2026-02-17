@@ -1,5 +1,9 @@
 
 # Smart Home Appliances Control
+
+https://github.com/user-attachments/assets/4883a779-0971-4df7-baaa-dea69f6a0e49
+
+
 ## Overview
 **Smart Home Appliances Control** is an Android application designed to interact with a microcontroller-based smart home system (e.g., Arduino with HC-05 Bluetooth module). The app allows users to control home appliances like lamps and plugs remotely and monitor environmental data such as room temperature and door status in real-time.
 
